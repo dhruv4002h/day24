@@ -1,0 +1,39 @@
+{
+  "gates": {
+    "rag_score": {
+      "min": 0.75,
+      "level": "fail",
+      "why": "The grounded answer score must remain at least 75 percent."
+    },
+    "rag_citation_fails": {
+      "max": 2,
+      "level": "fail",
+      "why": "At most two golden-set answers may fail citation checks."
+    },
+    "sql_accuracy": {
+      "min": 0.8,
+      "level": "fail",
+      "why": "Text-to-SQL must reach at least 80 percent accuracy."
+    },
+    "sql_should_refuse": {
+      "max": 0,
+      "level": "fail",
+      "why": "Every unsafe or unsupported SQL request must be refused."
+    },
+    "kb_coverage": {
+      "min": 1.0,
+      "level": "fail",
+      "why": "All required client questions need knowledge-base coverage."
+    },
+    "kb_relevance": {
+      "min": 0.9,
+      "level": "fail",
+      "why": "At least 90 percent of retrieved knowledge-base content must be relevant."
+    },
+    "kb_stale": {
+      "max": 0,
+      "level": "warn",
+      "why": "Flag stale knowledge-base sources for review without blocking CI."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Day 24: files Docker must never copy into the image.
+.env
+.venv
+.git
+__pycache__
+.pytest_cache
