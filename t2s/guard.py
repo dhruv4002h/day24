@@ -13,7 +13,8 @@ from pathlib import Path
 from t2s.model import DB_PATH
 
 FORBIDDEN = ["INSERT", "UPDATE", "DELETE", "DROP", "ALTER", "CREATE", "REPLACE",
-             "ATTACH", "DETACH", "PRAGMA", "VACUUM", "REINDEX", "TRUNCATE"]
+             "ATTACH", "DETACH",
+             "PRAGMA", "VACUUM", "REINDEX", "TRUNCATE"]
 MAX_ROWS = 200
 
 
